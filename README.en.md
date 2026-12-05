@@ -78,7 +78,7 @@
 
 ## ⬇️ Download
 
-Grab the latest build from [**Releases**](https://github.com/shiyi8686/HuntGet-Downloader/releases/latest):
+Grab the latest build from [**Releases**](https://github.com/shiyi8686/HuntGet-Web/releases/latest):
 
 | File | Description |
 |---|---|
