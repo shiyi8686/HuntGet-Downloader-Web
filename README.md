@@ -1,229 +1,230 @@
-# 吊打IDM下载器·全网视频下载器·猎速下载HuntGet · Windows 全能下载器
+# IDM Beater · All-in-one Video Downloader · HuntGet · Windows Download Manager
 
-> **访问官网 → [https://shiyi8686.github.io/HuntGet-Web/](https://shiyi8686.github.io/HuntGet-Web/)** （英文页：[English](https://shiyi8686.github.io/HuntGet-Web/english.html)）
+> **Visit the official site → [https://shiyi8686.github.io/HuntGet-Web-Downloader/english.html](https://shiyi8686.github.io/HuntGet-Web-Downloader/english.html)** (中文版：[中文官网](https://shiyi8686.github.io/HuntGet-Web-Downloader/))
 
-**简体中文** | [English](README.en.md)
-
-> **IDM 的免费替代**：[直链多线程](#-直链--普通文件)、[磁力 / BT](#-磁力--bt)、[视频音频解析](#-视频--音频)、[字幕下载](#-字幕)，
-> 一个客户端全搞定。内置 **yt-dlp / ffmpeg / aria2c / node**，不装环境，下载解压即用。
+> **Beats IDM**: direct links with multi-threaded acceleration, magnet / BitTorrent,
+> video & audio extraction, and subtitles — all in one client.
+> Bundles **yt-dlp / ffmpeg / aria2c / node**, so there is nothing to install or configure.
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4)
 ![Type](https://img.shields.io/badge/type-download%20manager-2E7D32)
 ![IDM](https://img.shields.io/badge/IDM-alternative-C62828)
 ![Price](https://img.shields.io/badge/price-free-success)
 
-> 本仓库只放**发布包与使用说明**，不含源码。
+[简体中文](README.md) | **English**
+
+> This repository only hosts **release builds and documentation**. No source code.
 
 ---
 
-## ✨ 一个软件，四件事
+## ✨ Four jobs, one app
 
-| 你会用到的场景 | HuntGet 怎么做 |
+| What you need | How HuntGet does it |
 |---|---|
-| 下载普通文件（zip / exe / iso / pdf…） | 粘贴直链即下，**多线程分块加速 + 断点续传** |
-| 磁力链接 / `.torrent` 种子 | 内置 BT 引擎（aria2c），可先看文件清单再勾选下载 |
-| 网页里的视频、音频、字幕 | 解析页面地址，**4K~144P 任选**，可只下音频、字幕可多选 |
-| 整个页面/主页/合集要批量 | B站合集、YouTube 播放列表、抖音主页……一次勾选全部推队列 |
+| Ordinary files (zip / exe / iso / pdf…) | Paste the direct link — **multi-threaded chunking + resume** |
+| Magnet links / `.torrent` files | Built-in BitTorrent engine (aria2c); inspect the file list before downloading |
+| Video, audio and subtitles on web pages | Paste the page URL — **4K down to 144P**, audio-only, multi-select subtitles |
+| Whole pages, channels, playlists | Bilibili collections, YouTube playlists, profile pages — select and queue them all at once |
 
-## 🚀 核心特色
+## 🚀 Highlights
 
-- **档位全开**：解析出这个视频的所有可选规格——分辨率、格式（MP4 / WebM）、编码（H.264 / VP9 / AV1）、帧率、HDR、文件大小，一行一个，勾哪个下哪个
-- **字幕多选**：每种语言一个独立 `.srt`，也可以烧进视频；自动字幕与原始字幕内容相同时自动去重
-- **限流自愈**：字幕被网站限流（`refused (too many requests)`）时，后台继续重试最多半小时，拿到了自动补上
-- **只下一段**：勾「仅下载部分内容」填起止时间，快速剪切（关键帧，几秒）或精确剪切（重新编码，时间准）
-- **章节处理**：视频带分章时可嵌入章节，或按章节拆成多个文件
-- **解析缓存**：同一视频 10 分钟内重复解析直接出结果，不用重新抓
-- **浏览器接管**：装扩展后，网页视频一键嗅探、浏览器下载自动接过来、登录状态（cookies）自动推给软件
-- **断点续传**：暂停、停止、关掉软件，下次接着下；关窗口默认隐藏到通知区域继续下
-- **队列与计划任务**：白天加任务，夜里自动跑
-- **全自动代理**：境外站点走你配的代理，国内站直连；代理可手动填 HTTP / SOCKS
-- **多语言 + 五皮肤**：简体中文 / 繁體中文 / English，简洁 / 暗黑 / 赛博 / 科技 / 可爱粉，切换立即生效
-- **内核自更新**：yt-dlp、ffmpeg、aria2c、node 可检查更新、安装、回退
+- **Every quality listed** — resolution, container (MP4 / WebM), codec (H.264 / VP9 / AV1), frame rate, HDR and file size, one row each; tick the one you want
+- **Multi-select subtitles** — one `.srt` per language, or burn them into the video; duplicate auto-generated / original tracks are de-duplicated automatically
+- **Rate-limit recovery** — when a site throttles subtitles (`refused (too many requests)`), the client keeps retrying in the background for up to half an hour and drops the files in as soon as they arrive
+- **Partial download** — set start / end time; fast cut (keyframe, seconds) or precise cut (re-encode, exact timing)
+- **Chapters** — embed chapter markers, or split the video into one file per chapter
+- **Parse cache** — the same video parses instantly for 10 minutes
+- **Browser takeover** — one-click video sniffing, automatic hand-off of browser downloads, and cookie push so logged-in HD sources work
+- **Resume anywhere** — pause, stop, close the app and continue later; closing the window keeps downloads running in the tray
+- **Queue & scheduler** — line up tasks during the day, let them run at night
+- **Proxy support** — manual HTTP / SOCKS with a test button; overseas sites go through it, domestic sites stay direct
+- **Localized UI** — Simplified Chinese / Traditional Chinese / English, five built-in themes (Clean / Dark / Cyber / Tech / Pink)
+- **Self-updating kernels** — check, install and roll back yt-dlp, ffmpeg, aria2c and node from inside the app
 
-## 🌐 支持的站点（主流站点）
+## 🌐 Supported sites (mainstream)
 
-- **国内**：B站、抖音、快手、微博、小红书、西瓜视频、腾讯视频、优酷、爱奇艺、AcFun、芒果TV、央视频
-- **国外**：YouTube、X（推特）、TikTok、Instagram、Facebook、Vimeo、Dailymotion、Twitch
-- **音乐**：网易云音乐、QQ音乐、酷狗、酷我
-- **其它**：磁力 / BT 链接、`.torrent` 种子、mp4 / m3u8 直链、任意文件直链
+- **China**: Bilibili, Douyin, Kuaishou, Weibo, Xiaohongshu, Xigua, Tencent Video, Youku, iQIYI, AcFun, Mango TV, CCTV
+- **Global**: YouTube, X (Twitter), TikTok, Instagram, Facebook, Vimeo, Dailymotion, Twitch
+- **Music**: NetEase Music, QQ Music, Kugou, Kuwo
+- **Other**: magnet / BitTorrent links, `.torrent` files, mp4 / m3u8 streams, any direct file link
 
-> 站点非常多，个别站点若不能自动解析，用「浏览器扩展的悬浮条」照样能下。
+> For the rare site that cannot be parsed automatically, the floating bar from the browser extension still works.
 
-## 🖼️ 软件截图
+## 🖼️ Screenshots
 
-**主界面：左边分类树，右边任务列表，底部总速度**
+**Main window — category tree on the left, task list on the right, total speed at the bottom**
 
-![主界面](docs/images/01-main.png)
+![Main window](docs/images/01-main.png)
 
-**添加下载地址**
+**Add a download**
 
-![添加下载地址](docs/images/02-add-url.png)
+![Add URL](docs/images/02-add-url.png)
 
-**从页面下载视频：档位列表 + 字幕 + 部分下载**
+**Download a video from a page — qualities, subtitles and partial download**
 
-![视频对话框](docs/images/03-video-dialog.png)
+![Video dialog](docs/images/03-video-dialog.png)
 
-| 档位列表（8 种清晰度一目了然） | 字幕多选与部分下载 |
+| Quality list (eight renditions at a glance) | Subtitles and partial download |
 |---|---|
-| ![档位](docs/images/04-formats.png) | ![字幕](docs/images/05-subtitles.png) |
+| ![Qualities](docs/images/04-formats.png) | ![Subtitles](docs/images/05-subtitles.png) |
 
-**选项与菜单**
+**Settings and menus**
 
-| HuntGet 配置 | 任务菜单 |
+| HuntGet settings | Task menu |
 |---|---|
-| ![选项](docs/images/06-options.png) | ![任务菜单](docs/images/07-task-menu.png) |
+| ![Settings](docs/images/06-options.png) | ![Task menu](docs/images/07-task-menu.png) |
 
-![视图菜单](docs/images/08-view-menu.png)
+![View menu](docs/images/08-view-menu.png)
 
-## ⬇️ 下载
+## ⬇️ Download
 
-从 [**Releases**](https://github.com/shiyi8686/HuntGet-Web/releases/latest) 拿最新版：
+Grab the latest build from [**Releases**](https://github.com/shiyi8686/HuntGet-Web/releases/latest):
 
-| 文件 | 说明 |
+| File | Description |
 |---|---|
-| `HuntGet_v1.0.0_Setup_win64.exe` | 安装版（安装向导 + 快捷方式，程序文件完全一样） |
-| `HuntGet_v1.0.0_portable_win64.zip` | 绿色版（主程序 + 四个内核 + 浏览器扩展 + 手册） |
+| `HuntGet_v1.0.0_Setup_win64.exe` | Installer edition (setup wizard + shortcuts; same program files) |
+| `HuntGet_v1.0.0_portable_win64.zip` | Portable build (client + four kernels + browser extension + manual) |
 
-安装版双击按向导装；绿色版解压到任意文件夹，双击 `HuntGet.exe` 就能用。不写系统目录，不装服务，可以放 U 盘带走。
+Run the installer and follow the wizard, or unzip the portable build anywhere and run `HuntGet.exe`. Nothing is written to system folders, no service is installed, and the portable folder can live on a USB stick.
 
-**要求**：Windows 10 / 11（64 位），约 400 MB 磁盘空间。下境外站点需要自备代理。
+**Requirements**: Windows 10 / 11 (64-bit), about 400 MB of disk space. A proxy of your own is required for overseas sites.
 
-> 解压后请保留 `内核` 文件夹——yt-dlp、ffmpeg、aria2c、node 都在里面，缺了视频会解析失败、音视频合并不了。
+> Keep the `内核` (kernels) folder next to the exe — yt-dlp, ffmpeg, aria2c and node live there. Without it video parsing fails and audio/video cannot be merged.
 
-## 🔧 安装（绿色版）
+## 🔧 Install
 
-1. 解压 zip，得到一个 `HuntGet` 文件夹
-2. 双击 `HuntGet.exe`
-3. 第一次会弹引导窗口，问语言和是否装浏览器扩展，照提示点完就行，以后不再弹
-4. 装浏览器扩展（Chrome / Edge / 360）：
-   - 地址栏输入 `chrome://extensions` 回车（Edge 是 `edge://extensions`）
-   - 右上角打开「开发者模式」
-   - 点「加载已解压的扩展程序」，选中 `extension` 目录
-   - 以前装过旧版的，先点「移除」再装，避免两个同名副本
+1. Unzip — you get a single `HuntGet` folder
+2. Run `HuntGet.exe`
+3. On first launch a welcome dialog asks for language and whether to install the browser extension; afterwards it never appears again
+4. Install the browser extension (Chrome / Edge / 360):
+   - Open `chrome://extensions` (`edge://extensions` on Edge)
+   - Turn on **Developer mode** (top right)
+   - Click **Load unpacked** and select the `extension` folder
+   - If an older copy is already installed, remove it first — two copies with the same name are easy to confuse
 
-> Chrome 137+ 默认停用自签 `.crx`，「加载已解压」才是可靠方式。
+> Chrome 137+ disables self-signed `.crx` files by default; **Load unpacked** is the reliable path.
 
-Firefox：`about:debugging` →「此 Firefox」→「临时载入附加组件」→ 选 `extension\Firefox\manifest.json`。
+Firefox: `about:debugging` → **This Firefox** → **Load Temporary Add-on** → pick `extension\Firefox\manifest.json`.
 
-## 📖 使用
+## 📖 How to use
 
-### 主界面
+### Main window
 
-| 位置 | 内容 |
+| Area | Contents |
 |---|---|
-| 菜单栏 | 任务(T)　文件(F)　下载(D)　视图(V)　激活(A) |
-| 工具栏 | 添加 URL、添加种子、续传、停止、全部停止、删除、清除已完成任务、选项、计划任务、启动队列、停止队列、预览 |
-| 左侧 | 类别树：所有下载任务、压缩包、文档、音乐、程序、视频、种子、未完成、已完成、队列 |
-| 右侧 | 下载列表：来源 / 文件名 / 大小 / 状态 / 剩余时间 / 传输速度 / 上传速度 / 节点 |
-| 底部 | 共几个任务、几个在下、当前总速度 |
+| Menu bar | Tasks · File · Downloads · View · Activate |
+| Toolbar | Add URL, Add torrent, Resume, Stop, Stop all, Delete, Clear completed, Options, Scheduler, Start queue, Stop queue, Preview |
+| Left | Category tree: All downloads, Archives, Documents, Music, Programs, Video, Torrents, Unfinished, Finished, Queue |
+| Right | Task list: Source / File name / Size / Status / Time left / Download speed / Upload speed / Peers |
+| Bottom | Task count, active downloads, total speed |
 
-列头点一次按该列排序，列头右边的小漏斗是筛选。状态含义：已完成 / 下载中 / 已停止 / 排队中 / 错误。
+Click a column header to sort; the funnel icon filters. Status values: Completed / Downloading / Stopped / Queued / Error.
 
-### 直链 / 普通文件
+### Direct links and ordinary files
 
-四种加法任选：工具栏「添加 URL」或 `Ctrl+N`；把链接拖进窗口；复制链接后软件会问要不要下；「任务 → 添加批量下载任务」一行一个链接。
+Four ways to add a task: toolbar **Add URL** or `Ctrl+N`; drag a link into the window; copy a link and confirm the prompt; or **Tasks → Add batch download** and paste one link per line.
 
-需要账号的地址勾「使用身份验证」填用户名密码。下载前可以改保存目录和文件名。
+Tick **Use authentication** for links that need a login. Save folder and file name can be changed before the download starts.
 
-### 视频 / 音频
+### Video and audio
 
-菜单「任务 → 从页面下载视频」，把**网页地址**（不是 `.mp4` 直链）粘进「页面地址」，点「查找」。
+Menu **Tasks → Download video from page**, paste the **page URL** (not a `.mp4` direct link) into the address field and click **Find**.
 
-- **档位**：一行一个规格，写着分辨率、格式、编码、帧率、HDR、文件大小，勾一个
-- **字幕**：可多选，每种语言一个 `.srt`；勾「将字幕嵌入视频」会烧进画面（需 ffmpeg，输出 MP4 / MKV）
-- **部分下载**：填起止时间只下这一段。快速剪切几秒完成、起点对齐关键帧；精确剪切时间准但慢
-- **章节**：可嵌入章节，或按章节拆分
-- 挑好点「立即下载」，或「稍后下载」放进队列
+- **Qualities** — one row per rendition: resolution, container, codec, frame rate, HDR, file size. Tick one.
+- **Subtitles** — multi-select, one `.srt` per language. Tick **Embed subtitles into video** to burn them in (needs ffmpeg, MP4 / MKV output only).
+- **Partial download** — set start / end time. Fast cut finishes in seconds and snaps to the nearest keyframe; precise cut is exact but slower.
+- **Chapters** — embed chapter markers, or split into one file per chapter.
+- Then click **Download now**, or **Download later** to queue it.
 
-### 字幕
+### Subtitles
 
-- 多语言一起下没问题，互不影响
-- 自动字幕和原始字幕内容完全相同时只留一份，不会给两个一样的文件
-- 下载完成了字幕没下来，多半是网站限流，后台会自动重试最多半小时，列表里的提示也会消失
-- 一直补不到：检查有没有登录（部分字幕要登录态，用扩展推 cookies），或换个网络节点
-- 字幕是独立文件，单独占一行，可以单独删，不影响视频
+- Multiple languages at once is fine — each becomes its own file
+- When an auto-generated track and the original track are byte-identical, only one is kept
+- If the video finished but subtitles did not arrive, the site is usually throttling. The client retries in the background for up to half an hour and clears the warning once the files land
+- Still missing? Check whether you are logged in (some tracks need a session — push cookies with the extension), or switch network node
+- Subtitles are independent files with their own row in the list; deleting one does not touch the video
 
-### 磁力 / BT
+### Magnet / BitTorrent
 
-「任务 → 打开种子文件」选 `.torrent`，「任务 → 添加磁力链接」粘 `magnet:`，或直接把 `.torrent` 拖进窗口。下载中可以右键任务：只下其中某几个文件、限制上下传速度、查看节点情况。
+**Tasks → Open torrent file** for a `.torrent`, **Tasks → Add magnet link** for a `magnet:` URL, or just drag the file into the window. Right-click a task to download only some files, cap up/down speed, or inspect peers.
 
-### 浏览器扩展
+### Browser extension
 
-能干三件事：**网页视频嗅探**、**接管浏览器下载**、**把登录状态推给软件**（下需要登录的高清视频要用）。
+It does three things: **video sniffing**, **taking over browser downloads**, and **pushing your login state** to the client (needed for HD sources behind a login).
 
-装好后打开支持的视频网页，鼠标移到画面上，右上角出现一条悬浮条，点一下就把这个视频交给 HuntGet 解析下载。悬浮条平时半透明常驻，不挡播放控件。
+Open a supported video page, move the mouse over the player and a floating bar appears in the top-right corner — one click sends that video to HuntGet. The bar stays semi-transparent so it never blocks playback controls.
 
-悬浮条不出现时依次检查：这一页视频加载完了吗、扩展开关是开的吗、软件在运行吗、改过扩展文件的话重新加载过吗。
+If the bar does not appear: check that the video has loaded, the extension is enabled, HuntGet is running, and — if you edited extension files — that you reloaded it.
 
-> 扩展通过本机 `127.0.0.1` 的端口和软件通信，**软件必须开着**；提示连不上就把软件关掉重开。
+> The extension talks to the client over `127.0.0.1`, so **the client must be running**. If it reports it cannot connect, close and reopen the client.
 
-### 代理
+### Proxy
 
-工具栏「选项」→ 页签「代理/SOCKS」→ 选「手动」→ 类型 HTTP → 地址 `127.0.0.1` → 端口填你代理软件给的（Clash 常见 `7890` / `55325`，v2rayN 常见 `10809`）→ 勾上 HTTP 和 HTTPS。
+**Options → Proxy/SOCKS → Manual**, type **HTTP**, address `127.0.0.1`, port from your proxy app (Clash usually `7890` or `55325`, v2rayN usually `10809`), then tick both HTTP and HTTPS.
 
-填完可以点「测试」验证。代理没开或节点挂了，表现就是解析一直转圈，或提示 `502` / 超时。
+Use the **Test** button to verify. A proxy that is down shows up as endless spinning on parse, or `502` / timeout errors.
 
-### 界面与主题
+### Themes
 
-菜单「视图」里可以改：隐藏类别、显示预览窗格（`Alt+P`）、自定义 URL 列表的列、深色模式、主题、界面大小、文本/字体、语言。
+**View** menu: hide categories, show the preview pane (`Alt+P`), choose columns, dark mode, theme, UI scale, fonts, language.
 
-五款皮肤，切换立即生效：简洁（默认）、暗黑、赛博、科技、可爱粉。
+Five themes, applied instantly: Clean (default), Dark, Cyber, Tech, Pink.
 
-## ❓ 常见问题
+## ❓ FAQ
 
-**解析一直转圈，或者报 502 / 超时？**
-境外站点要代理。检查选项里的代理填了没有、代理软件开着没有、节点是不是挂了。
+**Parsing spins forever, or 502 / timeout**
+Overseas sites need a proxy. Check that the proxy is configured, the proxy app is running, and the node works.
 
-**同一个视频第二次解析很快？**
-解析结果缓存十分钟，十分钟内重复解析直接出结果。
+**Why is the second parse of the same video instant?**
+Parse results are cached for ten minutes.
 
-**视频下下来了但没声音，或者只有声音没画面？**
-音视频是两条流，要靠 ffmpeg 合并。确认 `内核` 文件夹里 `ffmpeg.exe` 在，没被杀毒软件删掉。
+**Video plays but there is no sound, or sound but no picture**
+Audio and video are separate streams that ffmpeg must merge. Make sure `ffmpeg.exe` is still in the `内核` folder and was not removed by antivirus.
 
-**字幕提示「被限流了」？**
-网站在限制访问频率，不是软件坏了。后台会继续重试最多半小时；等不到就换个节点或明天再试。
+**Subtitles say “rate limited”**
+The site is throttling requests — the client is not broken. It keeps retrying in the background for up to half an hour; otherwise switch node and try again later.
 
-**扩展装了没反应 / 悬浮条不出现？**
-确认是「加载已解压」装的、扩展开关是开的、HuntGet 正在运行；改过扩展文件要点「重新加载」。有些页面视频在 iframe 里，等它加载完再把鼠标移到画面上。
+**Extension installed but nothing happens / no floating bar**
+Make sure it was installed with **Load unpacked**, the toggle is on, and HuntGet is running. Some pages keep the player inside an iframe — wait for it to load, then hover the video.
 
-**软件关掉后下载还在继续吗？**
-默认关闭窗口会隐藏到通知区域继续下（选项「常规」里可改）。想彻底退出用「任务 → 退出」。
+**Do downloads continue after closing the window?**
+By default yes — the window hides to the notification area and keeps downloading (change it in **Options → General**). Use **Tasks → Exit** to quit completely.
 
-**下载速度慢？**
-先看代理节点，再看有没有开限速，最后看同时下的任务是不是太多。
+**Downloads are slow**
+Check the proxy node first, then whether a speed limit is set, then how many tasks run at once.
 
-## 🆕 更新日志
+## 🆕 Changelog
 
-### v1.0.0（2026-12-06）
+### v1.0.0 (2026-12-06)
 
-- 首个公开版本
-- 直链多线程下载、断点续传、批量、队列、计划任务、限速
-- 网页视频解析：全档位列表、字幕多选与嵌入、部分下载、章节拆分
-- 字幕限流后台自动补下（最多半小时，拿到即落盘）
-- 自动字幕与原始字幕内容重复时去重
-- 解析结果缓存 10 分钟
-- 种子磁力（aria2c）
-- 浏览器扩展：悬浮条嗅探、下载接管、cookies 推送
-- 五款皮肤、三语言界面、代理设置、内核自更新
+- First public release
+- Multi-threaded direct downloads, resume, batch, queue, scheduler, speed limits
+- Web video parsing: full quality list, multi-select and embedded subtitles, partial download, chapter split
+- Background subtitle retry when a site rate-limits (up to half an hour, files land automatically)
+- De-duplication of identical auto-generated and original subtitle tracks
+- 10-minute parse cache
+- Magnet / BitTorrent via aria2c
+- Browser extension: floating-bar sniffing, download takeover, cookie push
+- Five themes, three UI languages, proxy settings, self-updating kernels
 
-## 🔒 校验
+## 🔒 Verify
 
-每个发布包都带一个 `sha256` 文件，下载后可以核对：
+Every release asset ships with a `sha256` file:
 
 ```powershell
 Get-FileHash .\HuntGet_v1.0.0_portable_win64.zip -Algorithm SHA256
 ```
 
-对比 `.sha256` 文件里的值，一致说明文件完整。
+Compare it with the value inside the `.sha256` file — matching means the download is intact.
 
-## ⚠️ 免责声明
+## ⚠️ Disclaimer
 
-- 本软件仅用于下载**你有权访问和保存**的内容，例如自己的文件、公开发布的资源、已获授权或明确允许下载的素材。
-- 请遵守你所在地区的法律法规，以及所访问网站的服务条款与版权规定。因使用本软件产生的任何版权纠纷或法律后果，由使用者自行承担。
-- 软件不内置、不提供、不代理任何受版权保护的内容，也不破解任何付费墙或会员权限。
-- 解析能力依赖第三方开源组件（yt-dlp 等），站点改版可能导致某些站点暂时失效，属于正常现象。
-- 本软件基于 GNU GPL v3 或更高版本发布；如需对应源码，可在本仓库提 Issue。视频解析使用 [yt-dlp](https://github.com/yt-dlp/yt-dlp)，种子下载使用 [librqbit](https://github.com/rmartin16/librqbit)，音视频处理使用 [FFmpeg](https://ffmpeg.org/)，各自遵循其原有许可。
+- This tool is only for downloading content **you have the right to access and keep**: your own files, publicly released resources, or material you are licensed or explicitly permitted to download.
+- Follow the laws of your jurisdiction and the terms of service and copyright rules of the sites you visit. Any copyright dispute or legal consequence arising from use of this software is the user's responsibility.
+- The software does not bundle, host or proxy any copyrighted content, and does not bypass paywalls or membership restrictions.
+- Parsing relies on third-party open-source components (yt-dlp and others); site redesigns may temporarily break individual sites.
+- This software is released under GNU GPL v3 or later; open an issue in this repository if you need the corresponding source. Video parsing uses [yt-dlp](https://github.com/yt-dlp/yt-dlp), BitTorrent uses [librqbit](https://github.com/rmartin16/librqbit), media processing uses [FFmpeg](https://ffmpeg.org/), each under its own license.
 
 ---
 
-**猎速下载 HuntGet 1.0.0** · Windows 10 / 11 64 位
+**HuntGet 1.0.0** · Windows 10 / 11 64-bit
