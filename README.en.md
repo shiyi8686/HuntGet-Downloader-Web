@@ -1,6 +1,6 @@
 # IDM Beater · All-in-one Video Downloader · HuntGet · Windows Download Manager
 
-> **Visit the official site → [https://shiyi8686.github.io/HuntGet-Web/english.html](https://shiyi8686.github.io/HuntGet-Web/english.html)** (中文版：[中文官网](https://shiyi8686.github.io/HuntGet-Web/))
+> **Visit the official site → [https://shiyi8686.github.io/HuntGet-Web-Downloader/english.html](https://shiyi8686.github.io/HuntGet-Web-Downloader/english.html)** (中文版：[中文官网](https://shiyi8686.github.io/HuntGet-Web-Downloader/))
 
 > **Beats IDM**: direct links with multi-threaded acceleration, magnet / BitTorrent,
 > video & audio extraction, and subtitles — all in one client.
